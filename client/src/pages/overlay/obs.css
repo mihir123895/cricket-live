@@ -1,0 +1,34 @@
+/* OBS overlay styles - keep lightweight and transparent-friendly */
+.obs-overlay {
+  width: 100%;
+  pointer-events: none;
+}
+.obs-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 16px;
+  backdrop-filter: blur(2px);
+}
+.team {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.team-right { justify-content: flex-end; }
+.team-logo { width: 36px; height: 36px; object-fit: cover; border-radius: 4px; }
+.team-name { font-weight: 600; font-size: 14px; opacity: 0.95; }
+.score { display: flex; flex-direction: column; align-items: center; pointer-events: none; }
+.score-main { display: flex; flex-direction: column; align-items: center; }
+.score-main .runs { font-size: 36px; font-weight: 700; }
+.score-main .rw { font-size: 14px; opacity: 0.9; }
+.small-info { font-size: 12px; opacity: 0.8; margin-top: 4px; }
+.obs-bottom { display: flex; justify-content: center; margin-top: 6px; }
+.best { padding: 6px 10px; background: rgba(0,0,0,0.4); border-radius: 6px; font-weight: 600; }
+.best.highlight { box-shadow: 0 6px 18px rgba(255,255,0,0.12); transform: translateY(-2px); transition: transform 300ms ease; }
+
+/* Reuse global animation classes (from index.css) */
+
+/* Ensure overlay elements render with transparency by default */
+.obs-overlay { background: transparent; }
